@@ -1,0 +1,1 @@
+db.inventory.updateOne( {item: "canvas3"}, {$set: {'size.uom' : 'in' ,'size.h' : 12}});
